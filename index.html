@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>마일리지·라운지 가이드</title>
+<meta property="og:title" content="마일리지로 비즈니스 타고, 라운지에서 쉬는 법">
+<meta property="og:description" content="벨라가 직접 써본 카드·긴급적립·라운지 이용법">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f7f9,#0f1820);--paper:light-dark(#ffffff,#172430);--ink:light-dark(#14232e,#e7eef3);--mute:light-dark(#5a6b77,#9fb0bc);--line:light-dark(#d9e3ea,#2a3b48);--sky:light-dark(#1f78c8,#6cb6f2);--sky-soft:light-dark(#e3f0fb,#16314a);--stamp:light-dark(#c8333f,#f07a84)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;padding-bottom:env(safe-area-inset-bottom)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(16px,4vw)}
+h1,h2{font-family:"Gowun Batang",serif;line-height:1.2;text-wrap:balance;margin:0}
+a{color:var(--sky)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.back{display:inline-flex;align-items:center;min-height:44px;font-size:14px;text-decoration:none;color:var(--mute);margin-top:12px}
+.hero{padding:16px 0 8px}
+.hero h1{font-size:clamp(30px,8vw,44px)}
+.hero p{color:var(--mute);margin:10px 0 22px}
+.pass{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px -18px rgba(10,40,70,.45);animation:up .6s ease-out both}
+@keyframes up{from{transform:translateY(12px);opacity:0}}
+.pass .top{background:var(--sky);color:#fff;padding:12px 18px;font-size:14px;font-weight:700;display:flex;justify-content:space-between;gap:8px}
+.route{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:20px 18px 8px}
+.code{font-family:"Gowun Batang",serif;font-size:clamp(34px,10vw,52px);line-height:1}
+.city{font-size:13px;color:var(--mute)}
+.route .r{text-align:right}
+.plane{color:var(--sky)}
+.cut{border-top:2px dashed var(--line);margin:14px 0 0;position:relative}
+.cut::before,.cut::after{content:"";position:absolute;top:-12px;width:22px;height:22px;border-radius:50%;background:var(--bg)}
+.cut::before{left:-12px}.cut::after{right:-12px}
+.stub{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:14px 18px 18px;font-size:13px;color:var(--mute)}
+.stub b{display:block;font-size:17px;color:var(--ink)}
+.stamp{color:var(--stamp);border:2px solid var(--stamp);border-radius:6px;padding:2px 8px;display:inline-block;transform:rotate(-4deg);font-weight:700;font-size:15px}
+.note{font-size:13px;color:var(--mute);margin:10px 2px 0}
+.sec{padding:34px 0 6px}
+.sec h2{font-size:clamp(24px,6vw,32px);margin-bottom:6px}
+.lead{color:var(--mute);margin:0 0 16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card ul,.card ol{margin:0;padding-left:20px}
+.card li{margin:4px 0}
+.tip{background:var(--sky-soft);border-color:transparent}
+.tip h3{color:var(--sky)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute);font-size:13px}}
+.toc{display:flex;gap:8px;overflow-x:auto;padding:18px 0 4px}
+.toc a{flex:none;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--paper);text-decoration:none;color:var(--ink);font-size:15px}
+.end{padding:34px 0 48px}
+.cta{background:var(--sky);color:#fff;border-radius:18px;padding:22px 20px}
+.cta h2{font-size:clamp(22px,6vw,28px)}
+.cta p{margin:8px 0 16px;opacity:.92}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;background:#fff;color:#0f3f6b;font-weight:700;text-decoration:none;margin-top:10px;text-align:center;padding:0 12px}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.src{font-size:13px;color:var(--mute);margin-top:22px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="https://bio.site/cruise_bella_">← 벨라 링크 모음으로</a>
+  <header class="hero">
+    <h1>마일리지로 비즈니스 타고, 라운지에서 쉬는 법</h1>
+    <p>제가 직접 써보면서 정리한 순서예요. 저장해두고 여행 전에 꺼내 보세요.</p>
+    <div class="pass" aria-label="벨라의 이번 탑승권 요약">
+      <div class="top"><span>BOARDING PASS · 벨라</span><span>프레스티지</span></div>
+      <div class="route">
+        <div><div class="code">ICN</div><div class="city">인천 ⇄ 왕복</div></div>
+        <svg class="plane" width="44" height="24" viewBox="0 0 44 24" aria-hidden="true"><path d="M2 12h40M30 4l12 8-12 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="r"><div class="code">ATL</div><div class="city">애틀랜타</div></div>
+      </div>
+      <div class="cut"></div>
+      <div class="stub">
+        <div>마일리지<b>97,500</b></div>
+        <div>현금<b>157,100원</b></div>
+        <div>운임<br><span class="stamp">0원</span></div>
+      </div>
+    </div>
+    <p class="note">벨라의 실제 영수증 기준이에요 (인천–애틀랜타 왕복 표 · 가는 편 비즈니스, 오는 편 비즈니스는 대기 중 · 항공 운임 0원 · 유류할증료 82,500원 + 세금 44,600원). 필요한 마일리지와 세금은 노선·시기마다 달라요.</p>
+  </header>
+</div>
+
+<div class="wrap">
+  <nav class="toc" aria-label="목차">
+    <a href="#earn">① 모으기</a><a href="#use">② 쓰기</a><a href="#lounge">③ 라운지</a>
+  </nav>
+
+  <section class="sec" id="earn">
+    <h2>① 마일리지 모으기</h2>
+    <p class="lead">비행기를 자주 안 타도, 평소 카드값으로 꽤 모여요.</p>
+
+    <div class="card">
+      <h3>비행기 탈 때</h3>
+      <ul>
+        <li>예약할 때나 출발 전 <b>스카이패스 회원번호</b>를 넣으면, 탑승 1~14일 뒤 자동으로 쌓여요.</li>
+        <li>깜빡했으면 공항 체크인 때 직원에게 회원번호를 말하면 돼요.</li>
+        <li>여권과 스카이패스의 <b>영문 이름</b>이 같아야 해요.</li>
+        <li>50% 이상 할인된 항공권 등 일부 특가는 적립이 안 돼요.</li>
+        <li>유효기간은 <b>10년</b>이라 천천히 모아도 괜찮아요.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>카드 쓸 때 — 벨라는 현대카드 대한항공카드</h3>
+      <p style="margin:0 0 8px">제가 쓰는 카드는 <b>현대카드 대한항공카드 150</b>이에요. 이렇게 쌓여요.</p>
+      <table class="stack">
+        <thead><tr><th>어디서</th><th>1천원당</th></tr></thead>
+        <tbody>
+          <tr><td data-l="어디서">국내외 모든 결제</td><td data-l="1천원당">1마일</td></tr>
+          <tr><td data-l="어디서">해외 결제 · 면세점</td><td data-l="1천원당">2마일</td></tr>
+          <tr><td data-l="어디서">대한항공 기내면세점</td><td data-l="1천원당">3마일</td></tr>
+          <tr><td data-l="어디서">덧붙여</td><td data-l="혜택">인천 2터미널 마티나 라운지 무료</td></tr>
+        </tbody>
+      </table>
+      <p class="note">150은 지금 신규 발급이 끝났어요. 새로 만든다면 대한항공카드 060·120·300 중에서 고르면 돼요 (전월 50만원 이상 사용 시 국내 1마일, 해외 2마일~). 다른 카드사에도 마일리지 카드가 있어요 (삼성 &amp; MILEAGE PLATINUM, 신한 Air One 등). 광고·협찬 아니고, 연회비·실적 조건은 바뀔 수 있으니 카드사에서 꼭 확인하세요.</p>
+    </div>
+
+    <div class="card">
+      <h3>마일리지가 조금 모자랄 때 — 긴급적립</h3>
+      <p style="margin:0 0 8px">제가 이번에 실제로 쓴 방법이에요. 대한항공 현대카드 회원만 쓸 수 있어요.</p>
+      <ol>
+        <li>현대카드 앱에서 <b>마일리지 긴급적립</b>을 신청해요.</li>
+        <li>모자란 마일리지를 <b>먼저 받아서</b> 바로 표를 끊어요. 한도는 카드마다 달라요.</li>
+        <li>이후 카드를 쓰면서 쌓이는 마일리지로 <b>최대 12개월 동안 자동 상환</b>돼요.</li>
+      </ol>
+      <p class="note" style="color:var(--stamp)">⚠ 12개월 안에 못 갚은 마일리지는 1마일당 30원으로 현금 청구돼요. 카드를 꾸준히 쓸 사람에게만 추천해요.</p>
+    </div>
+
+    <div class="card tip">
+      <h3>벨라 팁</h3>
+      <ul>
+        <li>여행 경비, 크루즈·호텔 결제처럼 <b>큰돈은 마일리지 카드</b>로 몰아서 써요.</li>
+        <li>해외 업체를 이용할 때는 2배로 쌓여요.</li>
+        <li>성수기 좌석은 빨리 사라져요. 마일리지가 조금 모자라도 <b>긴급적립으로 먼저 잡는 게</b> 나을 때가 있어요.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="use">
+    <h2>② 마일리지 쓰기</h2>
+    <p class="lead">쓰는 방법은 크게 두 가지예요.</p>
+
+    <div class="card">
+      <h3>보너스 항공권</h3>
+      <p style="margin:0">표 자체를 마일리지로 사요. 세금·유류할증료는 따로 현금으로 내요.</p>
+    </div>
+    <div class="card">
+      <h3>좌석 승급 (업그레이드)</h3>
+      <p style="margin:0">일반석 표를 산 뒤, 마일리지로 <b>비즈니스(프레스티지)</b>로 올려요. 모든 운임이 되는 건 아니라서, 예매할 때 승급 가능한 운임인지 확인하세요.</p>
+    </div>
+
+    <div class="card tip">
+      <h3>필요 마일리지 확인하는 법</h3>
+      <ol>
+        <li>대한항공 앱 → 스카이패스 → 마일리지 사용 메뉴</li>
+        <li>출발지·도착지·날짜를 넣으면 필요한 마일리지가 나와요.</li>
+        <li>성수기엔 더 많이 필요하고, 좌석이 빨리 차요. <b>미리 예약</b>이 제일 큰 팁이에요.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="lounge">
+    <h2>③ 공항 라운지 이용</h2>
+    <p class="lead">라운지에 들어가는 길은 세 가지예요.</p>
+
+    <div class="card">
+      <h3>1. 비즈니스(프레스티지) 탑승</h3>
+      <p style="margin:0">비즈니스석을 타면 그날 항공사 라운지를 이용할 수 있어요. 탑승권만 보여주면 돼요.</p>
+    </div>
+    <div class="card">
+      <h3>2. 라운지 카드 (PP카드·더라운지·드래곤패스)</h3>
+      <ul>
+        <li>좌석 등급과 상관없이 제휴 라운지에 들어가요.</li>
+        <li>인천공항에서 쓸 수 있는 곳: <b>스카이허브 라운지, 마티나 라운지, 라운지엘</b> 등</li>
+        <li>신용카드 혜택으로 받는 경우가 많아요. 이용 횟수·실적 조건은 카드마다 달라요.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>3. 현장 결제</h3>
+      <p style="margin:0">카드가 없어도 돈을 내고 들어갈 수 있어요. 인천공항 기준 1인 약 39~50달러예요.</p>
+    </div>
+
+    <div class="card tip">
+      <h3>벨라가 써본 방법</h3>
+      <ul>
+        <li>인천 1터미널 <b>스카이허브 라운지</b> (출국장 4층 29번 탑승구 근처): <b>PP카드(프라이어리티 패스)</b>로 입장, 최대 3시간</li>
+        <li>PP카드 하나면 비행기 좌석 등급과 상관없이, 여행 가는 나라 공항에서도 제휴 라운지를 쓸 수 있어요.</li>
+        <li>저는 <b>IBK기업은행 블리스5</b> 카드로 PP카드를 받았는데, 지금은 단종됐어요. PP카드를 주는 신용카드는 카드사마다 있으니 연회비·실적 조건을 비교해 보세요.</li>
+        <li>사람이 많으면 기다릴 수 있어요. 탑승 시간 넉넉하게 가세요.</li>
+        <li>2026년 12월 17일부터 아시아나가 스타얼라이언스를 떠나요. 1터미널 아시아나 라운지가 스타얼라이언스 라운지로 바뀌니, 카드로 들어갈 수 있는지 다시 확인하세요.</li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<div class="wrap end">
+  <div class="cta">
+    <h2>비행기 다음은 크루즈예요 🛳</h2>
+    <p>저는 이렇게 날아가서, 바다 위에서 한 달을 살아요. 첫 크루즈가 궁금하다면 무료 전자책부터 보세요.</p>
+    <a class="btn" href="https://drive.google.com/file/d/1nfFy585vNGN23CHiInZrN110BrefQKFC/view?usp=drivesdk">무료 전자책 「나의 완벽한 첫 크루즈」 받기</a>
+    <a class="btn ghost" href="https://www.instagram.com/bellaleeon/">인스타그램 @bellaleeon 팔로우</a>
+  </div>
+  <p class="src">참고: 대한항공 스카이패스 적립 안내, 대한항공 현대카드 안내, 카드고릴라 2026 마일리지 카드 정리, KB Think 공항라운지 안내, 트립닷컴 스타얼라이언스 라운지 안내. 2026년 12월 기준이며 조건은 바뀔 수 있어요.</p>
+</div>
+</body>
+</html>
